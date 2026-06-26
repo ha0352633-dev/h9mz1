@@ -1,0 +1,12 @@
+body{
+    background-color: rgb(93, 3, 116);
+}
+div{
+    height: 600px;
+    width: 400px;
+    background-color: white;
+    margin-left: auto;
+    margin-right: auto;
+    border: yellow solid 10px;
+}
+
